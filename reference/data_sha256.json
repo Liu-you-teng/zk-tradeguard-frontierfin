@@ -1,0 +1,53 @@
+{
+ "note": "原始輸入檔與中間檔之 SHA-256。inputs 不符＝FAIL（資料不是報告所用的版本）；processed 不符＝WARN（不同套件版本的浮點輸出格式可能不同，最終數字以 verify_report 為準）。",
+ "inputs": {
+  "data/raw/cbc/FTDOpenData005.csv": "5eb07ff2427a09be25368b825a80e24a3d4c585823bba0cd68a2ef35b5353204",
+  "data/raw/cbc/FTDOpenData006.csv": "8468d6e2ac25b163ad056700dc4c2a25b686475205b0cf34f0e258a5535cdcb0",
+  "data/raw/cbc/FTDOpenData003.csv": "a84d67e61642c47570890e480e0e31c389567e6584ee05d4c698719f70975dbd",
+  "data/raw/cbc/FTDOpenData004.csv": "feb411ea3a60c6e80f79a9ed9d52ea362b881e926df8fc35dce49ac60e99be76",
+  "data/raw/cbc/FTDOpenData022.csv": "8bd1ff802c74268b49784d8e1a51914e4403d89e4ffa822309157d2d89e7393a",
+  "data/raw/cbc/FTDOpenData023.csv": "868763263a1e7e7af24a029af104dc8080b30b1db595776c51c8954417c7f808",
+  "data/raw/cbc/FTDOpenData007.csv": "a3f402c9b2ad9f4a762ce9986e6aef4fafe312451ef7237324f6ca4113d9e664",
+  "data/raw/cbc/FTDOpenData008.csv": "85d69db648ff5685436ea1882fddf58f1fbc4d74f08df52e2b287caa2193eed0",
+  "data/raw/cbc/FTDOpenData009.csv": "2236c95ebd5b9ff00b8135936fb907e18497d7cc3162f794bbfa141ed1600ae2",
+  "data/raw/cbc/FTDOpenData010.csv": "c0aef59a82eec20b41b9821406aaed87be14f24c4ac20fc6ec98658a50948d87",
+  "data/raw/cbc/FTDOpenData013.csv": "78412d80b715a534ef1ddedef16cc80a0ff3e6459e5e3e7ce8c6a700f1364c17",
+  "data/raw/cbc/FTDOpenData014.csv": "4990b0a009080bc37d6890ebb363a440c8605254144cbdad315821d4ea318a25",
+  "data/raw/cbc/FTDOpenData001.csv": "a9fa4882b0088eec0bf88b730fb907b3e153eccd74b84e17def5132c3d49cf07",
+  "data/raw/cbc/FTDOpenData002.csv": "44235429e794ddf7e301d7f7c3097a728083ed6b722b8a91603ee7c558565ce8",
+  "data/raw/cbc/FTDOpenData020.csv": "dd3ed51a535ac2320e1193c9318cd24dcb8ea041922dde5912d35e7f76d8e919",
+  "data/raw/cbc/FTDOpenData021.csv": "c46a2aa4e943d57a9c6d21b664b47883a4b60c68e39eeb61d409bae7cd241335",
+  "data/raw/cbc/FTDOpenData011.csv": "7ca7cb2fbf3047fa0b48a27d2e5fff11e75e83e78dd025f3c8eca4b6f439b4da",
+  "data/raw/cbc/FTDOpenData012.csv": "c5cef4ff2c6031684a629fd98b1761cd9fd9c53080ccf676b85f919b1b20faa4",
+  "data/raw/cbc/FTDOpenData015.csv": "249942071e35ef8bd56b60eacf3c5741c984c969ceb498beb01675b3630f01df",
+  "data/raw/cbc/FTDOpenData016.csv": "d2555350092f67ff89548fcd4d993adeb6f265c83dba03b8b800558ca3cf5d7d",
+  "data/raw/cbc/FTDOpenData017.csv": "576f65079039928edc12ab982273b91536afc03212ad28716215d32a9d07390f",
+  "data/raw/cbc/FTDOpenData019.csv": "31a5daaef7899991378a88f973b7e844caf7aaf6b9c9191f995bcb4ddb60c900",
+  "data/raw/cbc/FTDOpenData018.csv": "312b4f913f665be68bbe44100c3d76e74bb458edb3528d603f4d6da971a53d72",
+  "data/raw/cbc/discovery_report.csv": "706e765d0290f1ab78f71eac749af6bbc3d03577f557e52b3c5610e8d8e89ba8",
+  "data/raw/cbc/resolved_resources.json": "bf8defb8d43e34128e6a46e124396614d7bce2b5260c9bb3bde5e292ff89f52b",
+  "data/raw/customs/u2010ex.csv": "528b8e41866bf12ba9e2e54dfe3f3dc5c89433ce4f20b9c9c693569763d4329a",
+  "data/raw/customs/u2010im.csv": "686f3884282eea4670f08c87840539975d7cab05a2d404ee1cb849e428d58a77",
+  "data/processed/slippage_samples.csv": "d7736c94c5c6dce5201e7e8c432e1922e9b6c0558557b466f8784d18e81fdc13",
+  "data/processed/slippage_by_amount.csv": "2eee8999f5ce6a1f9344006b6edd514df63df5b3454eeecbc491c3f3e5a4bf93"
+ },
+ "processed": {
+  "data/processed/customs_long.csv": "993e6a09be55c770db37ba82debb6b64587de10a2da1e3e65ccae7ea1c756719",
+  "data/processed/panel_monthly_export.csv": "721e0e0c649b2d2141d5052e052fe145ae10d7c012aca0b2c4d7b900ae3c3f6f",
+  "data/processed/panel_annual_export.csv": "ae02c010835d8101d2b383a5bd71efb51859ec77960d8be1ba989c62ddb9a1a3",
+  "data/processed/panel_monthly_import.csv": "921d729740ba71e1bbae1bc176098a7c2a8c3238d203478f5ea34c65ea59b723",
+  "data/processed/panel_annual_import.csv": "f37251e94c0bccb4cb93b9d2d09d67190b78594f50df59dc7683fa38cb811979",
+  "data/processed/cbc_country_long.csv": "70e485d46ae6137e0e56793812b113f35c5e7831884e6d7eb2eb1da70497cbc4",
+  "data/processed/paymethod_monthly.csv": "748fd4ac442d19d92b4eb94532c3040420d3dc61b3565df3144043ff55237850",
+  "data/processed/conversion_share.csv": "47babd639a82afb878d5f42b5c9b132d0b21bb172bc11cee1bf9ef3f2aae42d3"
+ },
+ "recorded_environment_lab509": {
+  "python": "3.10.12",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3",
+  "matplotlib": "3.10.9",
+  "requests": "2.34.2"
+ }
+}

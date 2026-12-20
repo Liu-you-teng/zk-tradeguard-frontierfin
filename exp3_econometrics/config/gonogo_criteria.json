@@ -1,0 +1,64 @@
+{
+  "_preregistered_on": "2026-12-15 (Asia/Taipei)，在下載任何央行／關務署資料之前寫定",
+  "_rule": "看到資料後不得修改本檔門檻；若需調整，另存 gonogo_criteria_amended.json 並在報告中逐條說明理由與時間。",
+  "sample_start": "2018-01",
+  "criteria": {
+    "G1_frequency": {
+      "desc": "央行國別出口收匯為月資料，且至少 80% 國家在 sample_start 之後有 >= 36 個月可用月值",
+      "min_share_countries": 0.8,
+      "min_months": 36,
+      "fail_action": "改用年資料面板（國家×年），事件研究改年頻；因果主張降級"
+    },
+    "G2_coverage": {
+      "desc": "可與關務署國別出口配對且 sample_start 之後缺值比例 <= 10% 的國家數",
+      "min_countries": 25,
+      "max_missing_share": 0.1
+    },
+    "G3_treated": {
+      "desc": "主規格（status=verified 且 event_type=in_force）處理世代數，且每世代處理後至少 6 期",
+      "min_cohorts": 3,
+      "min_post_periods_monthly": 6,
+      "min_post_periods_annual": 1
+    },
+    "G4_noise": {
+      "desc": "對數捕捉率（3 個月滾動和）各國月變動標準差之中位數；以及捕捉率中位數合理範圍",
+      "max_median_sd_dlog": 0.25,
+      "capture_ratio_plausible": [
+        0.2,
+        2.0
+      ]
+    },
+    "G5_pretrend": {
+      "desc": "Sun-Abraham 前期 IW 係數聯合檢定，WCR bootstrap（Webb 權重）p >= 0.10。另報（不作門檻）：隨機化推論 p、相對幅度敏感度之 breakdown M̄*",
+      "min_p": 0.1,
+      "gate_on": "wcr_only"
+    },
+    "G6_power": {
+      "desc": "以隨機化推論分布估計之最小可偵測效果（雙尾 5%、檢定力 80%：MDE = 2.8 × SD_RI）",
+      "max_mde_log_points": 0.15
+    }
+  },
+  "amendments_before_data": [
+    {
+      "when": "2026-12-15（仍未下載任何真實資料）",
+      "what": "G5 由『WCR 與 RI 皆 p>=0.10』改為『WCR p>=0.10』；前期檢定改為 IW 前期格（q=前期格數），不再檢定全部世代×前期係數",
+      "why": [
+        "以合成資料（11 個處理國、4 個世代、34 國、2018-01 起月資料、真實無前期趨勢）模擬 150 次：前期聯合檢定在名目 10% 下，漸近 CR1 χ² 拒絕率 55%、WCR（Webb）17%——漸近檢定嚴重過度拒絕，WCR 略為過度但可接受（偏向保守）",
+        "隨機化推論在處理後確有效果時，置換後的『對照國』帶有真實效果，前期檢定的置換分布不成立，故不宜作為前期門檻",
+        "全部世代×前期係數個數（約 28）接近群集數（約 34），群集穩健共變異矩陣秩不足，Wald 失真"
+      ],
+      "evidence_script": "tests/size_pretrend_sim.py"
+    },
+    {
+      "date": "2026-12-18",
+      "change": "a05 新增穩健性規格 drop_small_partners：排除 2018–2022 年月出口中位數 < 1,000 萬美元之國家（只依財政部分母決定，尚未取得央行資料）",
+      "reason": "財政部統計處 u2010ex.csv 顯示寮國、汶萊、盧森堡、卡達月出口中位數僅約 60 萬–680 萬美元，比率型結果變數在小分母下雜訊大；主規格不變，僅加報此穩健性結果",
+      "data_seen": "僅財政部統計處出口／進口月資料（分母）；央行外匯收支（分子）尚未下載"
+    }
+  ],
+  "decision_rule": {
+    "GO": "G1–G6 全部通過：主文報告因果 DID（仍須附穩健性與限制）",
+    "GO_WITH_CAVEATS": "G1–G4 通過，但 G5 或 G6 未通過其一：主文報告事件研究圖與估計，但措辭限於『與……一致』，不作因果結論",
+    "NO_GO": "G1–G4 任一未通過，或 G5 與 G6 皆未通過：主文改報嚴謹敘述統計＋單調假設下之通道流失界限，DID 移至附錄"
+  }
+}

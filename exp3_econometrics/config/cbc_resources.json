@@ -1,0 +1,35 @@
+{
+  "_note": "央行出進口外匯收支統計開放資料。csv 欄為已由 data.gov.tw 頁面核實之檔名；null 者由 a01 自動探索（data.gov.tw API → 資料集頁面 → 編號探測），探索結果寫入 data/raw/cbc/discovery_report.csv，請人工核對後再進 a03。",
+  "base_url": "https://www.cbc.gov.tw/public/data/OpenData/外匯局/",
+  "datasets": [
+    {"dataset_id": "80793", "scope": "asean",          "flow": "export", "csv": "FTDOpenData005.csv", "verified": true},
+    {"dataset_id": "80793", "scope": "asean",          "flow": "import", "csv": "FTDOpenData006.csv", "verified": true},
+    {"dataset_id": "80792", "scope": "asia_ex_asean",  "flow": "export", "csv": "FTDOpenData003.csv", "verified": true},
+    {"dataset_id": "80792", "scope": "asia_ex_asean",  "flow": "import", "csv": "FTDOpenData004.csv", "verified": true},
+    {"dataset_id": "80799", "scope": "paymethod",      "flow": "export", "csv": "FTDOpenData022.csv", "verified": true},
+    {"dataset_id": "80799", "scope": "paymethod",      "flow": "import", "csv": "FTDOpenData023.csv", "verified": true},
+    {"dataset_id": "80794", "scope": "americas",       "flow": "export", "csv": null, "verified": false},
+    {"dataset_id": "80794", "scope": "americas",       "flow": "import", "csv": null, "verified": false},
+    {"dataset_id": "80795", "scope": "europe",         "flow": "export", "csv": null, "verified": false},
+    {"dataset_id": "80795", "scope": "europe",         "flow": "import", "csv": null, "verified": false},
+    {"dataset_id": "80797", "scope": "mideast",        "flow": "export", "csv": null, "verified": false},
+    {"dataset_id": "80797", "scope": "mideast",        "flow": "import", "csv": null, "verified": false},
+    {"dataset_id": "81030", "scope": "region",         "flow": "export", "csv": null, "verified": false},
+    {"dataset_id": "81030", "scope": "region",         "flow": "import", "csv": null, "verified": false},
+    {"dataset_id": "7233",  "scope": "overview",       "flow": "export", "csv": null, "verified": false},
+    {"dataset_id": "80798", "scope": "currency",       "flow": "export", "csv": null, "verified": false}
+  ],
+  "probe_range": [1, 40],
+  "header_signatures": {
+    "asean": ["汶萊", "越南"],
+    "asia_ex_asean": ["香港", "韓國"],
+    "americas": ["阿根廷", "美國"],
+    "europe": ["比利時", "瑞典"],
+    "mideast": ["以色列", "沙烏地"],
+    "oceania": ["紐西蘭"],
+    "region": ["美洲地區", "歐洲地區"],
+    "paymethod": ["信用狀", "託收"],
+    "overview": ["結售"],
+    "currency": ["人民幣", "歐元"]
+  }
+}

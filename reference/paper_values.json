@@ -1,0 +1,2183 @@
+{
+ "n_checks": 363,
+ "checks": [
+  {
+   "id": "intro_exports_2025",
+   "where": "第1章",
+   "paper_value": "6,399.6",
+   "profile": "quick"
+  },
+  {
+   "id": "intro_share36",
+   "where": "第1章",
+   "paper_value": "95.0",
+   "profile": "quick"
+  },
+  {
+   "id": "intro_cbc36_2025",
+   "where": "第1章",
+   "paper_value": "3,720.9",
+   "profile": "quick"
+  },
+  {
+   "id": "remit_share_2026",
+   "where": "第1章／第4章",
+   "paper_value": "97.2",
+   "profile": "quick"
+  },
+  {
+   "id": "remit_share_2012",
+   "where": "第4章",
+   "paper_value": "87.2",
+   "profile": "quick"
+  },
+  {
+   "id": "conv_share_2026",
+   "where": "第1章／第4章",
+   "paper_value": "2.1",
+   "profile": "quick"
+  },
+  {
+   "id": "conv_share_2012",
+   "where": "第4章",
+   "paper_value": "7.8",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_R_mean",
+   "where": "表4-3 全部",
+   "paper_value": "7,892",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_R_median",
+   "where": "表4-3 全部",
+   "paper_value": "1,551",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_X_mean",
+   "where": "表4-3 全部",
+   "paper_value": "9,870",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_X_median",
+   "where": "表4-3 全部",
+   "paper_value": "1,931",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_capture_median",
+   "where": "表4-3 全部",
+   "paper_value": "0.731",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_lncap_mean",
+   "where": "表4-3 全部",
+   "paper_value": "−0.374",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_all_lncap_sd",
+   "where": "表4-3 全部",
+   "paper_value": "0.895",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_R_mean",
+   "where": "表4-3 處理國",
+   "paper_value": "7,300",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_R_median",
+   "where": "表4-3 處理國",
+   "paper_value": "1,594",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_X_mean",
+   "where": "表4-3 處理國",
+   "paper_value": "10,030",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_X_median",
+   "where": "表4-3 處理國",
+   "paper_value": "1,800",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_capture_median",
+   "where": "表4-3 處理國",
+   "paper_value": "0.841",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_lncap_mean",
+   "where": "表4-3 處理國",
+   "paper_value": "−0.089",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_treated_lncap_sd",
+   "where": "表4-3 處理國",
+   "paper_value": "0.707",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_R_mean",
+   "where": "表4-3 對照國",
+   "paper_value": "8,188",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_R_median",
+   "where": "表4-3 對照國",
+   "paper_value": "1,466.5",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_X_mean",
+   "where": "表4-3 對照國",
+   "paper_value": "9,790",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_X_median",
+   "where": "表4-3 對照國",
+   "paper_value": "2,179",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_capture_median",
+   "where": "表4-3 對照國",
+   "paper_value": "0.676",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_lncap_mean",
+   "where": "表4-3 對照國",
+   "paper_value": "−0.517",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_control_lncap_sd",
+   "where": "表4-3 對照國",
+   "paper_value": "0.945",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_nobs",
+   "where": "表4-3",
+   "paper_value": "297",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_ncountries",
+   "where": "表4-3",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t43_ntreated",
+   "where": "表4-3",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "cap_high_LUX",
+   "where": "第4章",
+   "paper_value": "7.29",
+   "profile": "quick"
+  },
+  {
+   "id": "cap_high_CHE",
+   "where": "第4章",
+   "paper_value": "3.71",
+   "profile": "quick"
+  },
+  {
+   "id": "cap_high_GBR",
+   "where": "第4章",
+   "paper_value": "2.69",
+   "profile": "quick"
+  },
+  {
+   "id": "cap_low_MMR",
+   "where": "第4章",
+   "paper_value": "0.08",
+   "profile": "quick"
+  },
+  {
+   "id": "aggcap_ctrl_2022",
+   "where": "第4章",
+   "paper_value": "1.100",
+   "profile": "quick"
+  },
+  {
+   "id": "aggcap_ctrl_2026",
+   "where": "第4章",
+   "paper_value": "0.585",
+   "profile": "quick"
+  },
+  {
+   "id": "aggcap_trt_2022",
+   "where": "第4章",
+   "paper_value": "0.705",
+   "profile": "quick"
+  },
+  {
+   "id": "aggcap_trt_2026",
+   "where": "第4章",
+   "paper_value": "0.611",
+   "profile": "quick"
+  },
+  {
+   "id": "mideast_import_corr",
+   "where": "第4章",
+   "paper_value": "−0.07",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_1000_med",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_1000_p05",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_1000_p95",
+   "where": "表4-4",
+   "paper_value": "0.30",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_1000_med",
+   "where": "表4-4",
+   "paper_value": "1.55",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_1000_p05",
+   "where": "表4-4",
+   "paper_value": "0.49",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_1000_p95",
+   "where": "表4-4",
+   "paper_value": "3.12",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_1000_exhausted",
+   "where": "表4-4",
+   "paper_value": "0.0",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_5000_med",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_5000_p05",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_5000_p95",
+   "where": "表4-4",
+   "paper_value": "1.14",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_5000_med",
+   "where": "表4-4",
+   "paper_value": "2.29",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_5000_p05",
+   "where": "表4-4",
+   "paper_value": "0.79",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_5000_p95",
+   "where": "表4-4",
+   "paper_value": "6.33",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_5000_exhausted",
+   "where": "表4-4",
+   "paper_value": "0.0",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_10000_med",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_10000_p05",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_10000_p95",
+   "where": "表4-4",
+   "paper_value": "1.80",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_10000_med",
+   "where": "表4-4",
+   "paper_value": "2.83",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_10000_p05",
+   "where": "表4-4",
+   "paper_value": "1.21",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_10000_p95",
+   "where": "表4-4",
+   "paper_value": "8.96",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_10000_exhausted",
+   "where": "表4-4",
+   "paper_value": "0.0",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_20000_med",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_20000_p05",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_20000_p95",
+   "where": "表4-4",
+   "paper_value": "3.27",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_20000_med",
+   "where": "表4-4",
+   "paper_value": "3.54",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_20000_p05",
+   "where": "表4-4",
+   "paper_value": "1.33",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_20000_p95",
+   "where": "表4-4",
+   "paper_value": "10.69",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_20000_exhausted",
+   "where": "表4-4",
+   "paper_value": "1.4",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_50000_med",
+   "where": "表4-4",
+   "paper_value": "0.60",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_50000_p05",
+   "where": "表4-4",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_50000_p95",
+   "where": "表4-4",
+   "paper_value": "8.45",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_50000_med",
+   "where": "表4-4",
+   "paper_value": "6.32",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_50000_p05",
+   "where": "表4-4",
+   "paper_value": "1.59",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_50000_p95",
+   "where": "表4-4",
+   "paper_value": "10.48",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_50000_exhausted",
+   "where": "表4-4",
+   "paper_value": "14.5",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_100000_med",
+   "where": "表4-4",
+   "paper_value": "2.95",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_100000_p05",
+   "where": "表4-4",
+   "paper_value": "0.71",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_100000_p95",
+   "where": "表4-4",
+   "paper_value": "11.62",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_100000_med",
+   "where": "表4-4",
+   "paper_value": "7.44",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_100000_p05",
+   "where": "表4-4",
+   "paper_value": "3.27",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_100000_p95",
+   "where": "表4-4",
+   "paper_value": "10.14",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_100000_exhausted",
+   "where": "表4-4",
+   "paper_value": "60.0",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_250000_med",
+   "where": "表4-4",
+   "paper_value": "11.03",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_250000_p05",
+   "where": "表4-4",
+   "paper_value": "6.95",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_MAX_250000_p95",
+   "where": "表4-4",
+   "paper_value": "17.68",
+   "profile": "quick"
+  },
+  {
+   "id": "t44_BitoPro_250000_exhausted",
+   "where": "表4-4",
+   "paper_value": "100.0",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_n_timestamps",
+   "where": "表4-1、表4-4",
+   "paper_value": "145",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_recompute_diff",
+   "where": "表4-4（由逐筆樣本重算）",
+   "paper_value": "0",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_hours",
+   "where": "表4-1、6.3",
+   "paper_value": "22.7",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_mean_gap_min",
+   "where": "表4-1",
+   "paper_value": "9.5",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_max_half_spread_bp",
+   "where": "第4章",
+   "paper_value": "0.15",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_max95_pct",
+   "where": "第4章",
+   "paper_value": "0.177",
+   "profile": "quick"
+  },
+  {
+   "id": "slip_med_le20k_le_004",
+   "where": "6.2（2 萬美元以下中位數不超過 0.04%）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "f3_lo_1000",
+   "where": "第4章、附錄A1",
+   "paper_value": "0.0015",
+   "profile": "quick"
+  },
+  {
+   "id": "f3_hi_1000",
+   "where": "第4章、附錄A1",
+   "paper_value": "0.031",
+   "profile": "quick"
+  },
+  {
+   "id": "f3_lo_250000",
+   "where": "第4章、附錄A1",
+   "paper_value": "0.070",
+   "profile": "quick"
+  },
+  {
+   "id": "f3_hi_250000",
+   "where": "第4章、附錄A1",
+   "paper_value": "0.177",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e29_with",
+   "where": "5.1",
+   "paper_value": "6,241",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e29_without",
+   "where": "5.1",
+   "paper_value": "7,241",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e30_with",
+   "where": "5.1",
+   "paper_value": "6,000",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e30_without",
+   "where": "5.1",
+   "paper_value": "7,000",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e31_with",
+   "where": "5.1",
+   "paper_value": "5,774",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e31_without",
+   "where": "5.1",
+   "paper_value": "6,774",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e32_with",
+   "where": "5.1",
+   "paper_value": "5,562.5",
+   "profile": "quick"
+  },
+  {
+   "id": "mega_e32_without",
+   "where": "5.1",
+   "paper_value": "6,562.5",
+   "profile": "quick"
+  },
+  {
+   "id": "b01_pass",
+   "where": "3.1（重現檢查 62 項）",
+   "paper_value": "62",
+   "profile": "quick"
+  },
+  {
+   "id": "b01_fail",
+   "where": "3.1",
+   "paper_value": "0",
+   "profile": "quick"
+  },
+  {
+   "id": "nvert_F0",
+   "where": "3.2",
+   "paper_value": "2,048",
+   "profile": "quick"
+  },
+  {
+   "id": "nvert_F1",
+   "where": "3.2",
+   "paper_value": "32,768",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F0",
+   "where": "表5-1",
+   "paper_value": "6,067",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F1",
+   "where": "表5-1",
+   "paper_value": "6,067",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F2",
+   "where": "表5-1",
+   "paper_value": "6,067",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F0_next",
+   "where": "表5-1 註",
+   "paper_value": "6,161",
+   "profile": "quick"
+  },
+  {
+   "id": "SW_F0",
+   "where": "表5-1",
+   "paper_value": "2,412",
+   "profile": "quick"
+  },
+  {
+   "id": "SG_F0",
+   "where": "表5-1",
+   "paper_value": "822",
+   "profile": "quick"
+  },
+  {
+   "id": "GS_mid_F0",
+   "where": "表5-1",
+   "paper_value": "10,080",
+   "profile": "quick"
+  },
+  {
+   "id": "SW_mid_F0",
+   "where": "表5-1",
+   "paper_value": "147,064",
+   "profile": "quick"
+  },
+  {
+   "id": "SW_mid_F1",
+   "where": "表5-1",
+   "paper_value": "16,571",
+   "profile": "quick"
+  },
+  {
+   "id": "SW_mid_F2",
+   "where": "表5-1",
+   "paper_value": "37,468",
+   "profile": "quick"
+  },
+  {
+   "id": "GS_mid_all_F1",
+   "where": "表5-1（G 全區間較便宜）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_S_vs_W_F1",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_G_vs_S_F1",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "GS_mid_all_F2",
+   "where": "表5-1（G 全區間較便宜）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_S_vs_W_F2",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_G_vs_S_F2",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F3_from",
+   "where": "表5-1",
+   "paper_value": "1,004",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_F3_to",
+   "where": "表5-1",
+   "paper_value": "6,067",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_S_vs_W_F3",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "F3_S_vs_W_upper",
+   "where": "表5-1 註",
+   "paper_value": "246,786",
+   "profile": "quick"
+  },
+  {
+   "id": "unident_G_vs_S_F3",
+   "where": "表5-1（未識別）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "F3_G_vs_S_upper",
+   "where": "表5-1 註",
+   "paper_value": "246,786",
+   "profile": "quick"
+  },
+  {
+   "id": "D_GS_F1_min_20130",
+   "where": "5.2",
+   "paper_value": "−178.73",
+   "profile": "quick"
+  },
+  {
+   "id": "D_GS_F1_max_20130",
+   "where": "5.2",
+   "paper_value": "8.44",
+   "profile": "quick"
+  },
+  {
+   "id": "D_GS_F3_min_20130",
+   "where": "5.2",
+   "paper_value": "−139.87",
+   "profile": "quick"
+  },
+  {
+   "id": "D_GS_F3_max_20130",
+   "where": "5.2",
+   "paper_value": "8.43",
+   "profile": "quick"
+  },
+  {
+   "id": "kappa_F1_1000",
+   "where": "5.3",
+   "paper_value": "7.43",
+   "profile": "quick"
+  },
+  {
+   "id": "kappa_F1_20000",
+   "where": "5.3",
+   "paper_value": "8.43",
+   "profile": "quick"
+  },
+  {
+   "id": "kappa_F1_100000",
+   "where": "5.3",
+   "paper_value": "12.65",
+   "profile": "quick"
+  },
+  {
+   "id": "kappa_F2_20000",
+   "where": "5.3",
+   "paper_value": "41.38",
+   "profile": "quick"
+  },
+  {
+   "id": "kappa_F2_100000",
+   "where": "5.3",
+   "paper_value": "177.38",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_1000",
+   "where": "表5-2",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_1000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_5000",
+   "where": "表5-2",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_5000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_20000",
+   "where": "表5-2",
+   "paper_value": "0.008",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_20000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.008",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_50000",
+   "where": "表5-2",
+   "paper_value": "0.285",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_50000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.286",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_100000",
+   "where": "表5-2",
+   "paper_value": "0.599",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_100000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.602",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_W_250000",
+   "where": "表5-2",
+   "paper_value": "0.790",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_W_250000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.793",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_1000",
+   "where": "表5-2",
+   "paper_value": "0.088",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_1000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.105",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_5000",
+   "where": "表5-2",
+   "paper_value": "0.023",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_5000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.024",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_20000",
+   "where": "表5-2",
+   "paper_value": "0.005",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_20000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.006",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_50000",
+   "where": "表5-2",
+   "paper_value": "0.001",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_50000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.002",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_100000",
+   "where": "表5-2",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_100000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_S_250000",
+   "where": "表5-2",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_S_250000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.000",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_1000",
+   "where": "表5-2",
+   "paper_value": "0.912",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_1000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.895",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_5000",
+   "where": "表5-2",
+   "paper_value": "0.977",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_5000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.976",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_20000",
+   "where": "表5-2",
+   "paper_value": "0.987",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_20000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.986",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_50000",
+   "where": "表5-2",
+   "paper_value": "0.714",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_50000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.713",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_100000",
+   "where": "表5-2",
+   "paper_value": "0.400",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_100000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.398",
+   "profile": "quick"
+  },
+  {
+   "id": "t52_G_250000",
+   "where": "表5-2",
+   "paper_value": "0.210",
+   "profile": "quick"
+  },
+  {
+   "id": "t52F3_G_250000",
+   "where": "表5-2（實測滑價）",
+   "paper_value": "0.207",
+   "profile": "quick"
+  },
+  {
+   "id": "mc_maxdiff_F3",
+   "where": "5.3",
+   "paper_value": "0.017",
+   "profile": "quick"
+  },
+  {
+   "id": "phi1_G_5000",
+   "where": "5.3",
+   "paper_value": "0.593",
+   "profile": "quick"
+  },
+  {
+   "id": "phi1_G_20000",
+   "where": "5.3",
+   "paper_value": "0.824",
+   "profile": "quick"
+  },
+  {
+   "id": "phi1_S_1000",
+   "where": "5.3",
+   "paper_value": "0.9996",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_cross_q50",
+   "where": "5.3",
+   "paper_value": "66,984",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_cross_q05",
+   "where": "5.3",
+   "paper_value": "27,943",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_cross_q95",
+   "where": "5.3",
+   "paper_value": "417,627",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_cross_inrange",
+   "where": "5.3",
+   "paper_value": "88.6",
+   "profile": "quick"
+  },
+  {
+   "id": "GW_G_all",
+   "where": "5.3",
+   "paper_value": "11.4",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.000_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "1,042",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.000_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "426",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.000_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,430",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.534_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "1,009",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.534_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "416",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.534_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,290",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.728_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "998",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.728_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "412",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_exp4_baseline_0.728_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,245",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.000_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "1,015",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.000_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "346",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.000_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "3,118",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.534_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "982",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.534_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "339",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.534_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,881",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.728_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "970",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.728_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "337",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_cbc_aggregate_0.728_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,807",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.000_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "1,014",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.000_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "421",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.000_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,208",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.534_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "983",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.534_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "411",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.534_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,088",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.728_Nstar_q50",
+   "where": "表5-3",
+   "paper_value": "972",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.728_Nstar_q05",
+   "where": "表5-3",
+   "paper_value": "407",
+   "profile": "quick"
+  },
+  {
+   "id": "t53_sme_assumed_0.728_Nstar_q95",
+   "where": "表5-3",
+   "paper_value": "2,050",
+   "profile": "quick"
+  },
+  {
+   "id": "nstar_drop_pct",
+   "where": "5.4",
+   "paper_value": "3.3",
+   "profile": "quick"
+  },
+  {
+   "id": "review_cost_d0",
+   "where": "5.4",
+   "paper_value": "61",
+   "profile": "quick"
+  },
+  {
+   "id": "review_cost_d534",
+   "where": "5.4",
+   "paper_value": "29",
+   "profile": "quick"
+  },
+  {
+   "id": "revenue_median",
+   "where": "5.4",
+   "paper_value": "1,255",
+   "profile": "quick"
+  },
+  {
+   "id": "fx_income_median",
+   "where": "5.4",
+   "paper_value": "25",
+   "profile": "quick"
+  },
+  {
+   "id": "dep_income_median",
+   "where": "5.4",
+   "paper_value": "930",
+   "profile": "quick"
+  },
+  {
+   "id": "fx_income_phi1",
+   "where": "5.4",
+   "paper_value": "985",
+   "profile": "quick"
+  },
+  {
+   "id": "zp_N300",
+   "where": "5.4、6.2",
+   "paper_value": "3,114",
+   "profile": "quick"
+  },
+  {
+   "id": "zp_N1000",
+   "where": "5.4",
+   "paper_value": "279",
+   "profile": "quick"
+  },
+  {
+   "id": "zp_N1000_q95",
+   "where": "5.4",
+   "paper_value": "1,403",
+   "profile": "quick"
+  },
+  {
+   "id": "zp_N3000",
+   "where": "5.4",
+   "paper_value": "0",
+   "profile": "quick"
+  },
+  {
+   "id": "nstar_vertex_min",
+   "where": "5.4",
+   "paper_value": "143",
+   "profile": "quick"
+  },
+  {
+   "id": "nstar_vertex_max",
+   "where": "5.4",
+   "paper_value": "8,276",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_n_units",
+   "where": "表5-4 主規格",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_n_treated",
+   "where": "表5-4 主規格",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_twfe_coef",
+   "where": "表5-4 主規格",
+   "paper_value": "0.275",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_twfe_se_cr1",
+   "where": "表5-4 主規格",
+   "paper_value": "0.116",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_twfe_p_wcr",
+   "where": "表5-4 主規格",
+   "paper_value": "0.021",
+   "profile": "full"
+  },
+  {
+   "id": "t54_main_sa_att",
+   "where": "表5-4 主規格",
+   "paper_value": "0.322",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_main_sa_att_p_wcr",
+   "where": "表5-4 主規格",
+   "paper_value": "0.003",
+   "profile": "full"
+  },
+  {
+   "id": "t54_main_pretrend_p_wcr",
+   "where": "表5-4 主規格",
+   "paper_value": "0.764",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_n_units",
+   "where": "表5-4 ln R",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_n_treated",
+   "where": "表5-4 ln R",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_twfe_coef",
+   "where": "表5-4 ln R",
+   "paper_value": "0.185",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_twfe_se_cr1",
+   "where": "表5-4 ln R",
+   "paper_value": "0.158",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_twfe_p_wcr",
+   "where": "表5-4 ln R",
+   "paper_value": "0.263",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_sa_att",
+   "where": "表5-4 ln R",
+   "paper_value": "0.075",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_sa_att_p_wcr",
+   "where": "表5-4 ln R",
+   "paper_value": "0.576",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_fx_pretrend_p_wcr",
+   "where": "表5-4 ln R",
+   "paper_value": "0.857",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_n_units",
+   "where": "表5-4 ln X",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_n_treated",
+   "where": "表5-4 ln X",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_twfe_coef",
+   "where": "表5-4 ln X",
+   "paper_value": "−0.090",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_twfe_se_cr1",
+   "where": "表5-4 ln X",
+   "paper_value": "0.152",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_twfe_p_wcr",
+   "where": "表5-4 ln X",
+   "paper_value": "0.563",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_sa_att",
+   "where": "表5-4 ln X",
+   "paper_value": "−0.247",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_sa_att_p_wcr",
+   "where": "表5-4 ln X",
+   "paper_value": "0.090",
+   "profile": "full"
+  },
+  {
+   "id": "t54_outcome_y_log_trade_pretrend_p_wcr",
+   "where": "表5-4 ln X",
+   "paper_value": "0.073",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_announce_n_units",
+   "where": "表5-4 公告日",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_announce_n_treated",
+   "where": "表5-4 公告日",
+   "paper_value": "13",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_announce_twfe_coef",
+   "where": "表5-4 公告日",
+   "paper_value": "0.143",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_announce_twfe_se_cr1",
+   "where": "表5-4 公告日",
+   "paper_value": "0.106",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_announce_twfe_p_wcr",
+   "where": "表5-4 公告日",
+   "paper_value": "0.195",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_announce_sa_att",
+   "where": "表5-4 公告日",
+   "paper_value": "0.081",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_announce_sa_att_p_wcr",
+   "where": "表5-4 公告日",
+   "paper_value": "0.404",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_announce_pretrend_p_wcr",
+   "where": "表5-4 公告日",
+   "paper_value": "0.408",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_mica_full_n_units",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_mica_full_n_treated",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_mica_full_twfe_coef",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.315",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_mica_full_twfe_se_cr1",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.130",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_mica_full_twfe_p_wcr",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.015",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_mica_full_sa_att",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.215",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_mica_full_sa_att_p_wcr",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.018",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_mica_full_pretrend_p_wcr",
+   "where": "表5-4 MiCA 全面適用日",
+   "paper_value": "0.034",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_n_units",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "36",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_n_treated",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "13",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_twfe_coef",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.246",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_twfe_se_cr1",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.109",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_twfe_p_wcr",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.028",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_sa_att",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.298",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_sa_att_p_wcr",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.005",
+   "profile": "full"
+  },
+  {
+   "id": "t54_spec_incl_ambiguous_pretrend_p_wcr",
+   "where": "表5-4 納入法制不明確國",
+   "paper_value": "0.629",
+   "profile": "full"
+  },
+  {
+   "id": "t54_hk_cn_merged_n_units",
+   "where": "表5-4 合併港中",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_hk_cn_merged_n_treated",
+   "where": "表5-4 合併港中",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_hk_cn_merged_twfe_coef",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.275",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_hk_cn_merged_twfe_se_cr1",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.116",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_hk_cn_merged_twfe_p_wcr",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.019",
+   "profile": "full"
+  },
+  {
+   "id": "t54_hk_cn_merged_sa_att",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.322",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_hk_cn_merged_sa_att_p_wcr",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.004",
+   "profile": "full"
+  },
+  {
+   "id": "t54_hk_cn_merged_pretrend_p_wcr",
+   "where": "表5-4 合併港中",
+   "paper_value": "0.768",
+   "profile": "full"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_n_units",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "29",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_n_treated",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "10",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_twfe_coef",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.312",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_twfe_se_cr1",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.125",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_twfe_p_wcr",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.012",
+   "profile": "full"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_sa_att",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.350",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_sa_att_p_wcr",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.003",
+   "profile": "full"
+  },
+  {
+   "id": "t54_drop_small_partners(BRN+LAO+LUX+QAT)_pretrend_p_wcr",
+   "where": "表5-4 排除小額夥伴",
+   "paper_value": "0.991",
+   "profile": "full"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_n_units",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "25",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_n_treated",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "3",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_twfe_coef",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.145",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_twfe_se_cr1",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.138",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_twfe_p_wcr",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.375",
+   "profile": "full"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_sa_att",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.093",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_sa_att_p_wcr",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.300",
+   "profile": "full"
+  },
+  {
+   "id": "t54_leave_out_BEL+DEU+ESP+FRA+ITA+LUX+NLD+SWE_pretrend_p_wcr",
+   "where": "表5-4 剔除歐盟 8 國",
+   "paper_value": "0.161",
+   "profile": "full"
+  },
+  {
+   "id": "t54_placebo_shift_2_n_units",
+   "where": "表5-4 安慰劑",
+   "paper_value": "33",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_placebo_shift_2_n_treated",
+   "where": "表5-4 安慰劑",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_placebo_shift_2_twfe_coef",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.018",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_placebo_shift_2_twfe_se_cr1",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.079",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_placebo_shift_2_twfe_p_wcr",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.829",
+   "profile": "full"
+  },
+  {
+   "id": "t54_placebo_shift_2_sa_att",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.012",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_placebo_shift_2_sa_att_p_wcr",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.836",
+   "profile": "full"
+  },
+  {
+   "id": "t54_placebo_shift_2_pretrend_p_wcr",
+   "where": "表5-4 安慰劑",
+   "paper_value": "0.663",
+   "profile": "full"
+  },
+  {
+   "id": "main_twfe_p_ri",
+   "where": "5.5",
+   "paper_value": "0.044",
+   "profile": "full"
+  },
+  {
+   "id": "main_sa_p_ri",
+   "where": "5.5",
+   "paper_value": "0.012",
+   "profile": "full"
+  },
+  {
+   "id": "main_mde",
+   "where": "5.5、6.3",
+   "paper_value": "0.382",
+   "profile": "full"
+  },
+  {
+   "id": "main_Mbar",
+   "where": "5.5",
+   "paper_value": "0.531",
+   "profile": "full"
+  },
+  {
+   "id": "iw_-6",
+   "where": "圖2",
+   "paper_value": "−0.013",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_-5",
+   "where": "圖2",
+   "paper_value": "−0.008",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_-4",
+   "where": "圖2",
+   "paper_value": "0.091",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_-3",
+   "where": "圖2",
+   "paper_value": "0.043",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_-2",
+   "where": "圖2",
+   "paper_value": "0.110",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_0",
+   "where": "圖2",
+   "paper_value": "0.152",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_1",
+   "where": "圖2",
+   "paper_value": "0.517",
+   "profile": "quick"
+  },
+  {
+   "id": "iw_2",
+   "where": "圖2",
+   "paper_value": "0.314",
+   "profile": "quick"
+  },
+  {
+   "id": "pre_max_change",
+   "where": "5.5",
+   "paper_value": "0.110",
+   "profile": "quick"
+  },
+  {
+   "id": "explore_loo_min",
+   "where": "5.5",
+   "paper_value": "0.269",
+   "profile": "quick"
+  },
+  {
+   "id": "explore_loo_max",
+   "where": "5.5",
+   "paper_value": "0.358",
+   "profile": "quick"
+  },
+  {
+   "id": "gap_dlncap_trt",
+   "where": "5.5",
+   "paper_value": "0.141",
+   "profile": "quick"
+  },
+  {
+   "id": "gap_dlncap_ctrl",
+   "where": "5.5",
+   "paper_value": "−0.166",
+   "profile": "quick"
+  },
+  {
+   "id": "gap_dlncap",
+   "where": "5.5",
+   "paper_value": "0.31",
+   "profile": "quick"
+  },
+  {
+   "id": "gap_share_exports",
+   "where": "5.5（約六成）",
+   "paper_value": "0.6",
+   "profile": "quick"
+  },
+  {
+   "id": "gap_share_receipts",
+   "where": "5.5（約四成）",
+   "paper_value": "0.4",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_EU8_exports",
+   "where": "5.5",
+   "paper_value": "−16.6",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_EU8_receipts",
+   "where": "5.5",
+   "paper_value": "9.9",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_USA_exports",
+   "where": "5.5",
+   "paper_value": "164.2",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_USA_receipts",
+   "where": "5.5",
+   "paper_value": "28.9",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_other_controls_exports",
+   "where": "5.5",
+   "paper_value": "46.9",
+   "profile": "quick"
+  },
+  {
+   "id": "growth_other_controls_receipts",
+   "where": "5.5",
+   "paper_value": "1.8",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_n_units",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "32",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_n_treated",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_twfe_coef",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.259",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_twfe_se_cr1",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.119",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_twfe_p_wcr",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.032",
+   "profile": "full"
+  },
+  {
+   "id": "t54_exclude_USA_sa_att",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.309",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_USA_sa_att_p_wcr",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.006",
+   "profile": "full"
+  },
+  {
+   "id": "t54_exclude_USA_pretrend_p_wcr",
+   "where": "表5-4 剔除美國（事後）",
+   "paper_value": "0.740",
+   "profile": "full"
+  },
+  {
+   "id": "t54_full_years_only_n_units",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "32",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_full_years_only_n_treated",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "10",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_full_years_only_twfe_coef",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.265",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_full_years_only_twfe_se_cr1",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.138",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_full_years_only_twfe_p_wcr",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.060",
+   "profile": "full"
+  },
+  {
+   "id": "t54_full_years_only_sa_att",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.316",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_full_years_only_sa_att_p_wcr",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.015",
+   "profile": "full"
+  },
+  {
+   "id": "t54_full_years_only_pretrend_p_wcr",
+   "where": "表5-4 只用完整年度（事後）",
+   "paper_value": "0.806",
+   "profile": "full"
+  },
+  {
+   "id": "t54_exclude_SGP_n_units",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "32",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_SGP_n_treated",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "11",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_SGP_twfe_coef",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.277",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_SGP_twfe_se_cr1",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.120",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_SGP_twfe_p_wcr",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.025",
+   "profile": "full"
+  },
+  {
+   "id": "t54_exclude_SGP_sa_att",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.325",
+   "profile": "quick"
+  },
+  {
+   "id": "t54_exclude_SGP_sa_att_p_wcr",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.004",
+   "profile": "full"
+  },
+  {
+   "id": "t54_exclude_SGP_pretrend_p_wcr",
+   "where": "表5-4 剔除新加坡（事後）",
+   "paper_value": "0.713",
+   "profile": "full"
+  },
+  {
+   "id": "fee_equivalence",
+   "where": "3.1",
+   "paper_value": "3,566",
+   "profile": "quick"
+  },
+  {
+   "id": "nstar_drop_pct_728",
+   "where": "5.4",
+   "paper_value": "4.4",
+   "profile": "quick"
+  },
+  {
+   "id": "oceania_AUS_imports_gt",
+   "where": "第4章（大洋洲方向）",
+   "paper_value": "8",
+   "profile": "quick"
+  },
+  {
+   "id": "oceania_AUS_012_gt_011",
+   "where": "第4章（大洋洲方向）",
+   "paper_value": "8",
+   "profile": "quick"
+  },
+  {
+   "id": "oceania_NZL_imports_gt",
+   "where": "第4章（大洋洲方向）",
+   "paper_value": "8",
+   "profile": "quick"
+  },
+  {
+   "id": "oceania_NZL_012_gt_011",
+   "where": "第4章（大洋洲方向）",
+   "paper_value": "8",
+   "profile": "quick"
+  },
+  {
+   "id": "gonogo_caveats",
+   "where": "5.5（附條件可用）",
+   "paper_value": "1",
+   "profile": "quick"
+  },
+  {
+   "id": "g6_threshold",
+   "where": "5.5（MDE 門檻 0.15）",
+   "paper_value": "0.15",
+   "profile": "quick"
+  }
+ ]
+}

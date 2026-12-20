@@ -1,0 +1,57 @@
+{
+  "_grades": {
+    "A": "本隊實測（Elliptic 時間外樣本、Groth16 / gas 收據）",
+    "P": "公開資料錨點（牌告、主計總處、央行統計、公開費率表）",
+    "C": "情境假設（無公開錨點；只能做界限與敏感度）"
+  },
+  "_note": "low/mid/high 前 15 項與 exp4_robustness/run_exp4_cost_model.py 相同（依《前瞻競賽_實驗數據與研究環境總整理》§4.3），b01 會驗證重現。其餘為 Phase 1 新增。",
+  "exchange_rate": {"value": 32.85, "unit": "TWD/USD", "grade": "P", "source": "臺灣銀行美元即期牌告 2026/11/18 09:03 買入 32.80／賣出 32.90 取中價"},
+  "params": {
+    "wire_send":      {"low": 25,     "mid": 45,     "high": 50,     "unit": "USD",      "grade": "P", "source": "NerdWallet（中位數 US$45）、SoFi（US$25–50）；美國銀行匯出費"},
+    "wire_interm":    {"low": 0,      "mid": 20,     "high": 50,     "unit": "USD",      "grade": "P", "source": "BookMyForex 每家 US$15–50；低值假設直達（C）"},
+    "wire_recv_twd":  {"low": 200,    "mid": 400,    "high": 800,    "unit": "TWD",      "grade": "P", "source": "國泰世華、台北富邦 國外匯入解款費"},
+    "half_spread":    {"low": 0.0005, "mid": 0.0015, "high": 0.0025, "unit": "share",    "grade": "P", "source": "臺銀牌告買賣價差之半（中值）；高低值為假設（C）"},
+    "wire_days":      {"low": 1,      "mid": 2,      "high": 3,      "unit": "days",     "grade": "C", "source": "假設；FSB 2025：B2B 一營業日內入帳 < 45%"},
+    "float_rate":     {"low": 0.03,   "mid": 0.03,   "high": 0.03,   "unit": "annual",   "grade": "C", "source": "在途資金機會成本年息 3%（假設）"},
+    "onramp_fixed":   {"low": 0,      "mid": 10,     "high": 10,     "unit": "USD",      "grade": "P", "source": "Coinbase 費率表"},
+    "onramp_rate":    {"low": 0,      "mid": 0,      "high": 0.002,  "unit": "share",    "grade": "C", "source": "高值為假設"},
+    "chain_fee":      {"low": 1.0,    "mid": 2.2,    "high": 4.5,    "unit": "USD",      "grade": "P", "source": "eco.com TRC20 轉帳費（2026/10/06）"},
+    "vasp_sell":      {"low": 0.0008, "mid": 0.0016, "high": 0.002,  "unit": "share",    "grade": "P", "source": "MAX、BitoPro 手續費"},
+    "slippage":       {"low": 0,      "mid": 0.0005, "high": 0.003,  "unit": "share",    "grade": "C", "source": "假設；待 a06 掛單簿取樣更新"},
+    "withdraw_twd":   {"low": 30,     "mid": 30,     "high": 30,     "unit": "TWD",      "grade": "P", "source": "國內交易所臺幣出金費"},
+    "l2_fee":         {"low": 0.0073, "mid": 0.0288, "high": 0.1596, "unit": "USD",      "grade": "C", "source": "實驗二 Arbitrum One 情境（gas 為 A 級實測、gas 價為情境）"},
+    "gw_fee_twd":     {"low": 300,    "mid": 300,    "high": 300,    "unit": "TWD",      "grade": "C", "source": "本隊定價"},
+    "conv_share":     {"low": 1.0,    "mid": 1.0,    "high": 1.0,    "unit": "share",    "grade": "C", "source": "exp4 基準：收款即全額結售（φ=1）；Phase 1 情境另設"},
+
+    "kS_fixed":       {"low": 0,      "mid": 8.4,    "high": 33.5,   "unit": "USD",      "grade": "C", "source": "出口商自行經 VASP 的文件與申報時間成本：主計總處 2025 全體受僱員工經常性薪資 47,884 元／月 ÷ 174 小時 ≈ 275 元／時（P）× 0、1、4 小時（C）÷ 匯率"},
+    "kS_rate":        {"low": 0,      "mid": 0,      "high": 0,      "unit": "share",    "grade": "C", "source": "比例型摩擦（預設 0，以 breakdown 分析呈現）"},
+    "hold_premium":   {"low": 0,      "mid": 0.0005, "high": 0.002,  "unit": "share",    "grade": "C", "source": "留存 USDT 期間之交易對手／贖回風險溢酬（假設）"},
+
+    "review_rate_rule": {"low": 0.02, "mid": 0.088,  "high": 0.15,   "unit": "share",    "grade": "C", "source": "規則式人工複查比例；中值取 Elliptic 規則式自身操作點 8.8%（A 級，但外部效度為 C）"},
+    "review_hours":   {"low": 0.25,   "mid": 0.5,    "high": 2.0,    "unit": "hours",    "grade": "C", "source": "每件人工複查工時（假設）"},
+    "fin_wage_hour":  {"low": 761,    "mid": 761,    "high": 761,    "unit": "TWD/hour", "grade": "P", "source": "主計總處 2025 金融及保險業勞動報酬 1,522,592 元／年（P）÷ 2,000 工時（C）"},
+    "infra_twd":      {"low": 2,      "mid": 5,      "high": 15,     "unit": "TWD",      "grade": "C", "source": "每筆基礎設施成本（假設）"},
+    "fixed_cost_twd": {"low": 6000000,"mid": 12000000,"high": 24000000,"unit": "TWD/year","grade": "C", "source": "銀行年固定成本（假設；以 N* 對固定成本之線性關係呈現）"},
+    "dep_margin":     {"low": 0.005,  "mid": 0.01,   "high": 0.02,   "unit": "annual",   "grade": "C", "source": "外幣存款淨利差（假設）"},
+    "hold_days":      {"low": 7,      "mid": 30,     "high": 90,     "unit": "days",     "grade": "C", "source": "留存外幣平均停留天數（假設）"}
+  },
+  "ai_reduction": {
+    "grade": "A",
+    "point": 0.534,
+    "ci95_block": [0.400, 0.728],
+    "break_lower": 0.0,
+    "source": "實驗一：Elliptic 時間外測試期，隨機森林 vs 規則式，召回率 0.9 之人工複查量降幅；95% CI 為依時間步整塊 bootstrap（實驗四）。break_lower=0 為第 43 步結構斷裂後模型失效之情境（由 A 級 F1 0.007–0.030 推得之假設）"
+  },
+  "conv_share_anchor": {
+    "grade": "P",
+    "values": {"2025-03": 0.0301, "2025-04": 0.0251, "2025-12": 0.0211, "2026-10": 0.0223},
+    "source": "央行出進口外匯收支概況月報：出口外匯『結售新台幣』÷『出口外匯收入』（114 年 3、4、12 月與 115 年 10 月）；為全體出口商加總，以大型企業為主",
+    "scenarios": {
+      "exp4_baseline": [1.0, 1.0],
+      "cbc_aggregate": [0.02, 0.031],
+      "sme_assumed": [0.3, 1.0]
+    }
+  },
+  "typical_amount_usd": {"value": 20000, "grade": "C", "source": "企劃書假設平均單筆 NT$60 萬"},
+  "amount_grid_usd": [100, 1000000]
+}

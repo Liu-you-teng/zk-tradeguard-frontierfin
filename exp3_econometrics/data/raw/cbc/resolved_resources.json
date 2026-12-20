@@ -1,0 +1,186 @@
+[
+  {
+    "csv": "FTDOpenData005.csv",
+    "dataset_id": "80793",
+    "scope": "asean",
+    "flow": "export",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData006.csv",
+    "dataset_id": "80793",
+    "scope": "asean",
+    "flow": "import",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData003.csv",
+    "dataset_id": "80792",
+    "scope": "asia_ex_asean",
+    "flow": "export",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData004.csv",
+    "dataset_id": "80792",
+    "scope": "asia_ex_asean",
+    "flow": "import",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData022.csv",
+    "dataset_id": "80799",
+    "scope": "paymethod",
+    "flow": "export",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData023.csv",
+    "dataset_id": "80799",
+    "scope": "paymethod",
+    "flow": "import",
+    "method": "config",
+    "inferred_flow": false
+  },
+  {
+    "csv": "FTDOpenData007.csv",
+    "dataset_id": "80794",
+    "scope": "americas",
+    "flow": "export",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData008.csv",
+    "dataset_id": "80794",
+    "scope": "americas",
+    "flow": "import",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData009.csv",
+    "dataset_id": "80795",
+    "scope": "europe",
+    "flow": "export",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData010.csv",
+    "dataset_id": "80795",
+    "scope": "europe",
+    "flow": "import",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData013.csv",
+    "dataset_id": "80797",
+    "scope": "mideast",
+    "flow": "export",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData014.csv",
+    "dataset_id": "80797",
+    "scope": "mideast",
+    "flow": "import",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData001.csv",
+    "dataset_id": "81030",
+    "scope": "region",
+    "flow": "export",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData002.csv",
+    "dataset_id": "81030",
+    "scope": "region",
+    "flow": "import",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData020.csv",
+    "dataset_id": "80798",
+    "scope": "currency",
+    "flow": "export",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData021.csv",
+    "dataset_id": "80798",
+    "scope": null,
+    "flow": "unknown",
+    "method": "datagov",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData011.csv",
+    "dataset_id": null,
+    "scope": "oceania",
+    "flow": "export",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData012.csv",
+    "dataset_id": null,
+    "scope": "oceania",
+    "flow": "import",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData015.csv",
+    "dataset_id": null,
+    "scope": null,
+    "flow": "export",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData016.csv",
+    "dataset_id": null,
+    "scope": null,
+    "flow": "import",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData017.csv",
+    "dataset_id": null,
+    "scope": null,
+    "flow": "unknown",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData019.csv",
+    "dataset_id": null,
+    "scope": null,
+    "flow": "unknown",
+    "method": "probe",
+    "inferred_flow": true
+  },
+  {
+    "csv": "FTDOpenData018.csv",
+    "dataset_id": null,
+    "scope": "overview",
+    "flow": "export",
+    "method": "probe",
+    "inferred_flow": true
+  }
+]

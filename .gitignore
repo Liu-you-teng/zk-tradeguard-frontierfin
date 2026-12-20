@@ -1,0 +1,18 @@
+# 執行後產生
+outputs/
+logs/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 合成資料與原始掛單簿快照不進版控
+exp3_econometrics/data/_smoke/
+exp3_econometrics/data/raw/orderbook/
+exp3_econometrics/data/interim/*
+!exp3_econometrics/data/interim/.gitkeep
+
+# 中間檔由腳本重建；只保留實測滑價（原始快照不散布，故以逐筆結果作為輸入）
+exp3_econometrics/data/processed/*
+!exp3_econometrics/data/processed/.gitkeep
+!exp3_econometrics/data/processed/slippage_samples.csv
+!exp3_econometrics/data/processed/slippage_by_amount.csv
